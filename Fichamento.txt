@@ -1,0 +1,3 @@
+Dia 04/03: Comecei a criação do aplicativo do nosso TCC, inicialmente, criei um App nativo com a linguagem React Native. Porém, por conta da linguagem robusta e de difícil manutenção, optamos para mudar a linguagem para o Creat React App, mas novamente mudei a linguagem de forma definitiva para o JavaScript com o framework React + Vite
+Dia 05/03: Comecei a criação das partes iniciais do web-app como um login funcional e o cadastro de perfil. Ainda não era junto para cadastrar a fazenda.
+Dia
